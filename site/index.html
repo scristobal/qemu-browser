@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Operating systems in a tab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="choose">
+  <h1>Operating systems in a tab</h1>
+  <p>Each one runs on a 64-bit PC inside this page, with its own screen, sound, keyboard and mouse. Nothing is installed, and closing the tab forgets everything.</p>
+  <ul id="machines"></ul>
+  <p id="cannot" hidden></p>
+</main>
+<main id="pc" hidden>
+  <div id="stage"><canvas id="screen" width="1280" height="800" tabindex="0" aria-label="The screen of the PC"></canvas>
+    <div id="loading"><p id="state" role="status"></p><progress id="progress" max="1" value="0"></progress></div></div>
+  <nav><a href="./">All systems</a><b id="name"></b><span id="disk"></span><button id="mute" aria-pressed="false">Mute</button><button id="full">Full screen</button></nav>
+</main>
+<script type="module" src="page.js"></script>
+</html>
